@@ -142,9 +142,9 @@ public class MySet<E> implements Set<E>{
             }
             return 0;
         }
+    }
 
-        public static <E> Comparator<Set<E>> setComparator(Comparator<E> cmp) {
-            return new SetComparator<>(cmp);
-        }
+    public static <E> Comparator<Set<E>> setComparator(Comparator<E> cmp) {
+        return new SetComparator<>(cmp);
     }
 }
